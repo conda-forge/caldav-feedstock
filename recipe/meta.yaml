@@ -26,6 +26,7 @@ requirements:
     - niquests
     - icalendar >6.0.0
     - icalendar-searcher >=1.1.0,<2
+    - calendaring-config >=0.5
     - recurring-ical-events >=2.0.0
     - dnspython
     - python-dateutil
